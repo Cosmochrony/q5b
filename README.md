@@ -38,6 +38,12 @@ $L^2(\mathbb{R})$), and every result consuming $L_\Pi$ is stated conditionally o
 
 Establishing [H-L], or replacing it, and constructing a full-rank extension are the open content of Q5.
 
+## Changes in version 2.4
+
+Completed hypotheses: non-commutation of the admissible generators needs, beyond irreducibility, a fibre of
+dimension greater than one and a conjugate pair generating the acting group (HeisenbergStructure). No other
+statement is changed.
+
 ## Keywords
 
 BFS stratification, Carnot–Carathéodory geometry, sub-Riemannian Laplacian, homogeneous dimension, Mosco convergence,
